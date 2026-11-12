@@ -1,0 +1,52 @@
+*Welcome to the Electro-King-Chess wiki!*
+
+*Electro King* is a fun chess game made by a 10 year old kid and antigravity
+
+*Game link*
+
+https://shankykiritpatel2-cmd.github.io/Electro-King-Chess/index.html
+
+*antigravity installations 
+
+link -
+ 
+*1 Windows*     - https://antigravity.google/download?os=windows#antigravity-2
+
+*2 macOS*       - https://antigravity.google/download?os=mac#antigravity-2
+
+*3 Linux*       - https://antigravity.google/download?os=linux#antigravity-2
+
+*4 *Googlebook* - https://antigravity.google/download?os=googlebook#antigravity-2
+
+
+*Antigravity CLI*
+
+
+*macOS*
+
+curl -fsSL https://antigravity.google/cli/install.sh | bash
+
+
+*Windows*
+
+*Windows PowerShell*
+
+irm https://antigravity.google/cli/install.ps1 | iex
+
+
+*Windows CMD*
+
+curl -fsSL https://antigravity.google/cli/install.cmd -o install.cmd && install.cmd && del install.cmd 
+
+*Linux*
+
+curl -fsSL https://antigravity.google/cli/install.sh | bash
+
+*Googlebook (Linux Terminal)*
+
+curl -fsSL https://antigravity.google/cli/install.sh | bash
+
+Thanks to Google antigravity to make this game 
+
+this game contains like normal chess game but electric or neon theme 
+

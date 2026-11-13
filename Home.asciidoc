@@ -1,52 +1,63 @@
-*Welcome to the Electro-King-Chess wiki!*
+# ⚡ ELECTRO KING
 
-*Electro King* is a fun chess game made by a 10 year old kid and antigravity
+Welcome to the official **Electro King** project wiki! ♟️
 
-*Game link*
+Electro King is a futuristic chess game that combines classic chess gameplay with an electric, neon-inspired visual style.
 
-https://shankykiritpatel2-cmd.github.io/Electro-King-Chess/index.html
+## 🎮 Play the Game
 
-*antigravity installations 
+🌐 **Web Version:**  
+https://shankykiritpatel2-cmd.github.io/Electro-King-Chess/
 
-link -
- 
-*1 Windows*     - https://antigravity.google/download?os=windows#antigravity-2
+The web version can be played in a modern browser on Windows, macOS, Linux, tablets, and mobile devices.
 
-*2 macOS*       - https://antigravity.google/download?os=mac#antigravity-2
+## 🛠️ Project Development
 
-*3 Linux*       - https://antigravity.google/download?os=linux#antigravity-2
+Electro King is developed as a project containing both a web version and an Android version.
 
-*4 *Googlebook* - https://antigravity.google/download?os=googlebook#antigravity-2
+### Project Structure
 
+- `web/` — Main web game source
+- `android/` — Android Studio project
+- `shared/` — Shared branding and project assets
 
-*Antigravity CLI*
+## ⚡ Development Tools
 
+This project was developed with assistance from **Google Antigravity** and other development tools.
 
-*macOS*
+Antigravity is available for:
 
-curl -fsSL https://antigravity.google/cli/install.sh | bash
+- 🪟 **Windows**
+- 🍎 **macOS**
+- 🐧 **Linux**
+- 💻 **Chromebook**
 
+### Installation Links
 
-*Windows*
+- **Windows:** [Download Antigravity for Windows](https://antigravity.google/download?os=windows)
+- **macOS:** [Download Antigravity for macOS](https://antigravity.google/download?os=mac)
+- **Linux:** [Download Antigravity for Linux](https://antigravity.google/download?os=linux)
+- **Chromebook:** [Download Antigravity for Chromebook](https://antigravity.google/download?os=googlebook)
 
-*Windows PowerShell*
+For additional setup options and command-line installation instructions, see the official Antigravity documentation.
 
-irm https://antigravity.google/cli/install.ps1 | iex
+## 🤝 For Developers
 
+If you're interested in exploring or contributing to the project:
 
-*Windows CMD*
+1. Clone the Electro King repository.
+2. Review the `README.md` for the project structure and setup instructions.
+3. Make changes in the appropriate project folder.
+4. Test your changes before contributing.
 
-curl -fsSL https://antigravity.google/cli/install.cmd -o install.cmd && install.cmd && del install.cmd 
+## 📱 Platforms
 
-*Linux*
+- 🌐 **Web:** Available through modern web browsers.
+- 📱 **Android:** Native Android project included in the repository.
 
-curl -fsSL https://antigravity.google/cli/install.sh | bash
+## 🚀 Project Status
 
-*Googlebook (Linux Terminal)*
+Electro King is actively being developed and improved.
 
-curl -fsSL https://antigravity.google/cli/install.sh | bash
-
-Thanks to Google antigravity to make this game 
-
-this game contains like normal chess game but electric or neon theme 
-
+---
+Created by Viaan Patel ⚡♟️

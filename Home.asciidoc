@@ -1,63 +1,40 @@
-# ⚡ ELECTRO KING
+# 👑⚡ Electro King Chess (v2.0.1)
+**Tagline:** *Think Smart. Play Strong. Rule the Board.*  
+**Created by:** Viaan Patel • **Published by:** Shanky Patel  
 
-Welcome to the official **Electro King** project wiki! ♟️
-
-Electro King is a futuristic chess game that combines classic chess gameplay with an electric, neon-inspired visual style.
-
-## 🎮 Play the Game
-
-🌐 **Web Version:**  
-https://shankykiritpatel2-cmd.github.io/Electro-King-Chess/
-
-The web version can be played in a modern browser on Windows, macOS, Linux, tablets, and mobile devices.
-
-## 🛠️ Project Development
-
-Electro King is developed as a project containing both a web version and an Android version.
-
-### Project Structure
-
-- `web/` — Main web game source
-- `android/` — Android Studio project
-- `shared/` — Shared branding and project assets
-
-## ⚡ Development Tools
-
-This project was developed with assistance from **Google Antigravity** and other development tools.
-
-Antigravity is available for:
-
-- 🪟 **Windows**
-- 🍎 **macOS**
-- 🐧 **Linux**
-- 💻 **Chromebook**
-
-### Installation Links
-
-- **Windows:** [Download Antigravity for Windows](https://antigravity.google/download?os=windows)
-- **macOS:** [Download Antigravity for macOS](https://antigravity.google/download?os=mac)
-- **Linux:** [Download Antigravity for Linux](https://antigravity.google/download?os=linux)
-- **Chromebook:** [Download Antigravity for Chromebook](https://antigravity.google/download?os=googlebook)
-
-For additional setup options and command-line installation instructions, see the official Antigravity documentation.
-
-## 🤝 For Developers
-
-If you're interested in exploring or contributing to the project:
-
-1. Clone the Electro King repository.
-2. Review the `README.md` for the project structure and setup instructions.
-3. Make changes in the appropriate project folder.
-4. Test your changes before contributing.
-
-## 📱 Platforms
-
-- 🌐 **Web:** Available through modern web browsers.
-- 📱 **Android:** Native Android project included in the repository.
-
-## 🚀 Project Status
-
-Electro King is actively being developed and improved.
+Welcome to the official **Electro King Chess** Wiki! Electro King is a cross-platform chess game built for **Android** and **Web**, combining classic chess strategy with a sleek neon interface and the official **Stockfish** chess engine.
 
 ---
-Created by Viaan Patel ⚡♟️
+
+## ✨ Key Features
+
+### 🤖 Stockfish AI (100 – 2800 Elo)
+- **Custom Elo Slider:** Choose any AI strength from **100 Elo (Beginner)** up to **2800 Elo (Grandmaster)** in 100-Elo steps.
+- **🎲 Random Opponent:** Challenge a surprise AI rating between 100 and 2800 Elo.
+- **⭐ Recommended Presets:** One-tap presets for **Easy (600)**, **Medium (1200)**, **Difficult (1700)**, and **Hard (2200)**.
+- **Offline Ready:** Stockfish runs locally in a Web Worker so gameplay stays smooth with zero lag.
+
+### 🌐 Online Friend Match & Local Play
+- **Online Friend Match:** Create a **6-digit Room Code** and share it with a friend to play live across devices.
+- **Pass & Play:** Play locally against a friend on the same device.
+- **Match Timers:** Choose **None**, **3m Blitz**, **5m Rapid**, or **10m**.
+- **Board Orientation:** Play as White, Black, or Random, with optional board flipping.
+
+### 🧩 Daily Tactics & Streaks
+- **5 Daily Puzzles:** Solve 5 tactical checkmate challenges every day to build your **Day Streak** and earn points.
+- **Hints & Legal Move Highlights:** Built-in hints and move indicators help you learn and improve.
+
+### 🏆 Global Leaderboard & Profile
+- **Real Player Rankings:** Compete globally by **Points** and **Wins** (no fake bots).
+- **Menu Overview:** View your **All-Time Tactics Solved**, **Game Appearances**, **Last 5 Matches**, and **Top 5 Leaderboard** right from the home screen.
+- **Achievements & Cloud Sync:** Sign in with Google or Email to sync your stats, profile picture, and match history across devices.
+
+### 🎨 Themes & Customization
+- Switch between **Electro**, **Obsidian**, **Gold**, and **Matrix** themes in **Settings**.
+- Toggle sound effects, haptic vibration, chessboard coordinates, and evaluation bar.
+
+---
+
+## 🔗 Official Links
+- **Play on Web:** https://shankykiritpatel2-cmd.github.io/Electro-King-Chess/
+- **Support Email:** noctwebsitestudio@gmail.com
